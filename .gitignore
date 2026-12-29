@@ -1,0 +1,16 @@
+# Java compiled files
+*.class
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# Build folders
+out/
+target/
+
+# Mac system files
+.DS_Store
+
+# Local environment files
+.env
